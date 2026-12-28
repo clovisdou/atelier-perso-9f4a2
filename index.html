@@ -130,19 +130,19 @@ h2{font-family:var(--serif);font-size:clamp(28px,7.5vw,36px);line-height:1.03;le
 .brief:nth-child(3) .brief-dot{background:var(--sage);box-shadow:0 0 0 5px var(--sage-soft)}
 .brief strong{display:block;font-size:15px;line-height:1.35;margin-bottom:2px}
 .brief p{margin:0;color:var(--muted);font-size:13.5px;line-height:1.5}
-.brief p b{color:var(--ink);font-weight:700}
+.brief p b{color:var(--ink);font-weight:700;white-space:nowrap}
 .safe-note{display:inline-flex;align-items:center;gap:7px;margin:2px 0 0;padding:6px 10px;border-radius:999px;background:var(--sage-soft);color:#315244;font-size:11px;font-weight:750;letter-spacing:.02em}
 .safe-note::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--sage)}
 
 .timeline{list-style:none;margin:0;padding:6px 20px 8px}
-.tl-item{position:relative;display:grid;grid-template-columns:64px minmax(0,1fr);gap:16px;padding:16px 0 17px}
+.tl-item{position:relative;display:grid;grid-template-columns:76px minmax(0,1fr);gap:12px;padding:16px 0 17px}
 .tl-item + .tl-item{border-top:1px solid var(--line)}
 .tl-date{display:flex;flex-direction:column;align-items:flex-start;line-height:1}
-.tl-day{font-family:var(--serif);font-weight:600;font-size:29px;letter-spacing:-.045em;color:var(--ink)}
-.tl-month{margin-top:5px;font-size:9.5px;font-weight:850;letter-spacing:.13em;text-transform:uppercase;color:var(--coral-deep)}
+.tl-day{font-family:var(--serif);font-weight:600;font-size:29px;letter-spacing:-.045em;color:var(--ink);white-space:nowrap}
+.tl-month{margin-top:5px;font-size:9.5px;font-weight:850;letter-spacing:.13em;text-transform:uppercase;color:var(--coral-deep);white-space:nowrap}
 .tl-copy h3{margin:1px 0 3px;font-size:15.5px;line-height:1.3;letter-spacing:-.01em}
 .tl-copy p{margin:0;color:var(--muted);font-size:13.5px;line-height:1.5}
-.tl-copy p b{color:var(--ink);font-weight:700}
+.tl-copy p b{color:var(--ink);font-weight:700;white-space:nowrap}
 .tl-item.is-now .tl-day{color:var(--coral-deep)}
 
 .filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 4px 13px}
