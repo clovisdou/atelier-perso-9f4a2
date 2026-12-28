@@ -164,8 +164,8 @@ h2{font-family:var(--serif);font-size:clamp(29px,7.7vw,38px);line-height:1.02;le
 .tl-item.is-now .tl-day{color:var(--coral-deep)}
 
 /* ── Les dossiers ────────────────────────── */
-.filters{display:flex;flex-wrap:wrap;gap:5px;margin:0 3px 14px}
-.filter{appearance:none;min-height:44px;padding:0 10px;border-radius:999px;border:1px solid rgba(16,35,58,.15);background:rgba(255,253,247,.55);color:var(--ink);font-size:12px;font-weight:800;letter-spacing:.005em;cursor:pointer;touch-action:manipulation;transition:background .18s,color .18s,border-color .18s,box-shadow .18s,transform .18s}
+.filters{display:flex;flex-wrap:nowrap;gap:4px;margin:0 3px 14px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.filter{appearance:none;flex:0 0 auto;min-height:44px;min-width:44px;padding:0 6px;border-radius:999px;border:1px solid rgba(16,35,58,.15);background:rgba(255,253,247,.55);color:var(--ink);font-size:11.5px;font-weight:800;letter-spacing:.005em;white-space:nowrap;cursor:pointer;touch-action:manipulation;transition:background .18s,color .18s,border-color .18s,box-shadow .18s,transform .18s}
 .filter:active{transform:scale(.97)}
 .filter[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fffdf7;box-shadow:0 7px 15px rgba(16,35,58,.16)}
 .grid{display:grid;grid-template-columns:1fr;gap:12px}
