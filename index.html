@@ -97,13 +97,13 @@ section{scroll-margin-top:16px}
 h1{font-family:var(--serif);margin:0;font-size:clamp(41px,12.4vw,76px);font-weight:600;line-height:.91;letter-spacing:-.058em;color:#fffaf2}
 h1 em{font-style:italic;color:#ffa08a}
 .hero-copy{margin:18px 0 0;max-width:310px;color:#d4dfea;font-size:15.5px;line-height:1.55}
-.hero-meta{display:flex;align-items:center;gap:8px;margin-top:17px;color:#b6c8d9;font-size:11.5px;font-weight:650;letter-spacing:.045em;text-transform:uppercase}
+.hero-meta{display:flex;align-items:center;gap:8px;margin-top:17px;color:#b6c8d9;font-size:11.5px;font-weight:650;letter-spacing:.045em;text-transform:uppercase;white-space:nowrap}
 .live-dot{width:7px;height:7px;border-radius:50%;background:#f2b866;box-shadow:0 0 0 4px rgba(242,184,102,.14)}
 .hero-art{justify-self:end;align-self:center;width:100%;max-width:136px;transform:rotate(2.5deg);filter:drop-shadow(0 16px 20px rgba(0,0,0,.22))}
 .hero-art svg{display:block;width:100%;height:auto}
-.toc{display:flex;gap:8px;margin-top:28px;padding-top:15px;border-top:1px solid rgba(255,255,255,.14);overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.toc{display:flex;gap:7px;margin-top:28px;padding-top:15px;border-top:1px solid rgba(255,255,255,.14);overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
 .toc::-webkit-scrollbar{display:none}
-.toc a{flex:0 0 auto;display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:999px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.055);color:#f8f2e8;text-decoration:none;font-size:10.5px;font-weight:820;letter-spacing:.12em;text-transform:uppercase;white-space:nowrap}
+.toc a{flex:0 0 auto;display:inline-flex;align-items:center;min-height:44px;padding:0 12px;border-radius:999px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.055);color:#f8f2e8;text-decoration:none;font-size:10px;font-weight:820;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap}
 .toc a:active{background:rgba(255,255,255,.15)}
 .toc a.toc-main{border-color:rgba(242,184,102,.44);color:#ffe1bd}
 
@@ -164,8 +164,8 @@ h2{font-family:var(--serif);font-size:clamp(29px,7.7vw,38px);line-height:1.02;le
 .tl-item.is-now .tl-day{color:var(--coral-deep)}
 
 /* ── Les dossiers ────────────────────────── */
-.filters{display:flex;flex-wrap:wrap;gap:7px;margin:0 3px 14px}
-.filter{appearance:none;min-height:44px;padding:0 15px;border-radius:999px;border:1px solid rgba(16,35,58,.15);background:rgba(255,253,247,.55);color:var(--ink);font-size:12.5px;font-weight:780;letter-spacing:.015em;cursor:pointer;touch-action:manipulation;transition:background .18s,color .18s,border-color .18s,box-shadow .18s,transform .18s}
+.filters{display:flex;flex-wrap:wrap;gap:5px;margin:0 3px 14px}
+.filter{appearance:none;min-height:44px;padding:0 10px;border-radius:999px;border:1px solid rgba(16,35,58,.15);background:rgba(255,253,247,.55);color:var(--ink);font-size:12px;font-weight:800;letter-spacing:.005em;cursor:pointer;touch-action:manipulation;transition:background .18s,color .18s,border-color .18s,box-shadow .18s,transform .18s}
 .filter:active{transform:scale(.97)}
 .filter[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fffdf7;box-shadow:0 7px 15px rgba(16,35,58,.16)}
 .grid{display:grid;grid-template-columns:1fr;gap:12px}
@@ -237,6 +237,7 @@ footer{padding:34px 15px calc(18px + env(safe-area-inset-bottom));text-align:cen
 .foot-mark svg{display:block;width:33px;height:33px;flex:0 0 auto}
 .foot-rule{width:42px;height:2px;border-radius:2px;background:var(--coral);margin:0 auto 13px}
 footer p{margin:4px 0}
+.nowrap{white-space:nowrap}
 
 .js .reveal{opacity:0;transform:translateY(10px);transition:opacity .55s ease,transform .55s ease}
 .js .reveal.in{opacity:1;transform:none}
@@ -336,7 +337,7 @@ footer p{margin:4px 0}
         <p class="kicker">Le carnet de Clovis</p>
         <h1>Bonjour<br><em>Clovis.</em></h1>
         <p class="hero-copy">Le fil calme de tes projets — ce qui avance, ce qui attend, ce qui vient.</p>
-        <div class="hero-meta"><span class="live-dot"></span>Édition du 28 décembre 2026</div>
+        <div class="hero-meta"><span class="live-dot"></span>Édition du 28.12.2026</div>
       </div>
       <div class="hero-art" aria-hidden="true"><svg><use href="#passerelle-mark"></use></svg></div>
     </div>
@@ -368,7 +369,7 @@ footer p{margin:4px 0}
       </article>
       <article class="daily-item">
         <span class="di-label">Dîner · noté au sheet</span>
-        <h3>Ichiban Sushi Express · n° 19</h3>
+        <h3>Ichiban Sushi Express · n°&nbsp;19</h3>
         <p>À Rémire-Montjoly, avec Paulo. Ton dîner et le sien sont notés dans le tableau pour le 28 décembre.</p>
       </article>
       <article class="daily-item">
@@ -532,7 +533,7 @@ footer p{margin:4px 0}
   <footer>
     <div class="foot-mark"><svg aria-hidden="true"><use href="#passerelle-small"></use></svg>La Passerelle</div>
     <div class="foot-rule"></div>
-    <p>Dernière mise à jour : 28 décembre 2026 à 17 h 38 (Cayenne).</p>
+    <p>Dernière mise à jour : 28 décembre 2026 · <span class="nowrap">17 h 38, Cayenne.</span></p>
     <p>Prix observés ce jour-là, hors livraison sauf mention. Rien n'est réservé, commandé ni payé sans ton accord.</p>
     <p>Tenu à jour par Twin à chaque changement.</p>
   </footer>
